@@ -1,0 +1,38 @@
+body{
+    background-color: #f8f9fa;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.navbar-brand{
+    font-weight: bold;
+}
+
+.card{
+    border-radius: 10px;
+}
+
+.card-header{
+    font-weight: bold;
+}
+
+.table th{
+    text-align: center;
+    vertical-align: middle;
+}
+
+.table td{
+    vertical-align: middle;
+}
+
+.btn{
+    border-radius: 6px;
+}
+
+img{
+    object-fit: cover;
+}
+
+footer{
+    color: gray;
+    font-size: 14px;
+}
